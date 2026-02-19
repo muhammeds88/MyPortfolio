@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | Muhammed Salim</title>
+  <title>Contact | Muhammed Salim</title>
 
   <link rel="stylesheet" href="portfolio.css" />
   <link rel="icon" href="favicon.png" />
@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
@@ -20,7 +22,7 @@
       <h1 class="logo">Muhammed Salim</h1>
 
       <div class="header-actions">
-        <a href="resume.pdf" class="btn btn-outline" download>Download CV</a>
+        <a href="resume.pdf" class="btn btn-download" download>Download CV</a>
         <button class="theme-toggle" id="themeToggle">🌙</button>
       </div>
     </div>
@@ -28,101 +30,87 @@
 
   <section class="section">
     <div class="container">
-      <h2 class="section-title">About Me</h2>
+      <h2 class="section-title">Contact</h2>
       <p class="section-desc">
-        I am a motivated student with a strong interest in technology, business, and entrepreneurship.
-        I enjoy learning new skills, building projects, and improving myself daily.
+        You can connect with me using the platforms below or send me a message directly.
       </p>
 
       <div class="grid-2">
-        <div class="card">
-          <h3>Personal Info</h3>
-          <ul class="info-list">
-            <li><span>Name:</span> Muhammed Salim</li>
-            <li><span>Age:</span> 20</li>
-            <li><span>Languages:</span> Malayalam, English</li>
-            <li><span>Interests:</span> Tech, Business, Fitness</li>
-          </ul>
-        </div>
 
         <div class="card">
-          <h3>Career Objective</h3>
-          <p>
-            My goal is to develop strong skills in development and business so I can build a successful career
-            and eventually start my own company.
-          </p>
-          <p class="highlight-text">
-            Consistency + Skills = Growth.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+          <h3>Find Me Online</h3>
+          <p class="small-text">Click any icon to open my profile.</p>
 
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Education</h2>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/share/1Jy6fwStec/" target="_blank" title="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
 
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="dot"></span>
-          <div class="timeline-content">
-            <h3>B.Tech Computer Engineering</h3>
-            <p class="timeline-small">2023 - Present</p>
-            <p>Focused on web development, project building, and practical skills.</p>
+            <a href="https://www.instagram.com/smuhammed._" target="_blank" title="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://x.com/muhammed_s88" target="_blank" title="X (Twitter)">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+            <a href="https://github.com/muhammeds88" target="_blank" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/muhammed-s-0372b4283?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://wa.me/918891257899" target="_blank" title="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="mailto:muhammeds0911@gmail.com" title="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+
+            <a href="https://discord.com" target="_blank" title="Discord">
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://duolingo.com" target="_blank" title="Duolingo">
+              <i class="fa-brands fa-github"></i>
+            </a>
           </div>
         </div>
 
-        <div class="timeline-item">
-          <span class="dot"></span>
-          <div class="timeline-content">
-            <h3>Higher Secondary</h3>
-            <p class="timeline-small">2021 - 2023</p>
-            <p>Completed higher secondary education with strong academic base.</p>
-          </div>
+        <div class="card">
+          <h3>Send a Message</h3>
+
+          <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Write your message..." required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+
+          <p class="note-text">
+            Note: This form is design-only. To make it work, you need a backend or Formspree.
+          </p>
         </div>
+
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Skills</h2>
-
-      <div class="skills-wrap">
-        <span class="skill-tag">HTML</span>
-        <span class="skill-tag">CSS</span>
-        <span class="skill-tag">Responsive Design</span>
-        <span class="skill-tag">Java Basics</span>
-        <span class="skill-tag">C Programming</span>
-        <span class="skill-tag">Communication</span>
-        <span class="skill-tag">Teamwork</span>
-        <span class="skill-tag">Problem Solving</span>
-      </div>
-
-      <div class="card extra-card">
-        <h3>Currently Learning</h3>
-        <p>
-          JavaScript, Data Analytics, Business Strategy, and UI Design.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <p>© 2026 Muhammed Salim. All Rights Reserved.</p>
-
-    <div class="footer-nav-box">
-      <a href="index.html">Home</a>
-      <a href="about.html" class="active">Me</a>
-      <a href="projects.html">Projects</a>
-      <a href="certificates.html">Certificates</a>
-      <a href="experience.html">Experience</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </footer>
+  <div class="footer-nav-box">
+    <a href="index.html">Home</a>
+    <a href="about.html">Me</a>
+    <a href="projects.html">Projects</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="experience.html">Experience</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
 
   <button id="scrollTopBtn">↑</button>
+
   <script src="script.js"></script>
 
 </body>

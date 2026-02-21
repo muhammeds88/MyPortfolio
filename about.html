@@ -3,16 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | Muhammed Salim</title>
-
+  <title>About | Muhammed Salim</title>
   <link rel="stylesheet" href="portfolio.css" />
-  <link rel="icon" href="favicon.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://kit.fontawesome.com/7b3f87f60b.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -22,7 +15,7 @@
       <h1 class="logo">Muhammed Salim</h1>
 
       <div class="header-actions">
-        <a href="resume.pdf" class="btn btn-download" download>Download CV</a>
+        <a href="resume.pdf" class="btn btn-outline download-btn" download>Download CV</a>
         <button class="theme-toggle" id="themeToggle">🌙</button>
       </div>
     </div>
@@ -30,88 +23,51 @@
 
   <section class="section">
     <div class="container">
-      <h2 class="section-title">Contact</h2>
+      <h2 class="section-title">About Me</h2>
       <p class="section-desc">
-        You can connect with me using the platforms below or send me a message directly.
+        I am a Computer Science Student with a strong interest in Business, Technology,
+        and Entrepreneurship. I love learning new skills, building useful projects,
+        and exploring real-world applications of technology.
       </p>
+      <p>#Tech #Business #Entrepreneur #Sports #Fitness </p>
+      <br>
 
-      <div class="grid-2">
-
+      <div class="grid-4">
         <div class="card">
-          <h3>Find Me Online</h3>
-          <p class="small-text">Click any icon to open my profile.</p>
-
-          <div class="social-icons">
-            <a href="https://www.facebook.com/share/1Jy6fwStec/" target="_blank" title="Facebook">
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-
-            <a href="https://www.instagram.com/smuhammed._" target="_blank" title="Instagram">
-              <i class="fa-brands fa-instagram"></i>
-            </a>
-
-            <a href="https://x.com/muhammed_s88" target="_blank" title="X (Twitter)">
-              <i class="fa-brands fa-x-twitter"></i>
-            </a>
-
-            <a href="https://github.com/muhammeds88" target="_blank" title="GitHub">
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/muhammed-s-0372b4283?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-
-            <a href="https://wa.me/918891257899" target="_blank" title="WhatsApp">
-              <i class="fa-brands fa-whatsapp"></i>
-            </a>
-
-            <a href="mailto:muhammeds0911@gmail.com" title="Email">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-
-            <a href="https://discord.com" target="_blank" title="Discord">
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a href="https://duolingo.com" target="_blank" title="Duolingo">
-              <i class="fa-brands fa-github"></i>
-            </a>
-          </div>
+          <h3>Personal Info</h3>
+          <ul class="info-list">
+            <li><span>Name:</span> Muhammed Salim</li>
+            <li><span>DOB:</span> 01-03-2005</li>
+            <li><span>Language:</span> Malayalam, English</li>
+            <li><span>Interests:</span> Business, Tech, Sports</li>
+          </ul>
         </div>
 
         <div class="card">
-          <h3>Send a Message</h3>
-
-          <form class="contact-form">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <input type="text" placeholder="Subject" required>
-            <textarea placeholder="Write your message..." required></textarea>
-            <button type="submit">Send Message</button>
-          </form>
-
-          <p class="note-text">
-            Note: This form is design-only. To make it work, you need a backend or Formspree.
+          <h3>Career Objective</h3>
+          <p>
+            My goal is to build a strong career in Technology and Business by gaining
+            practical experience through projects and real-world learning.
+          </p>
+          <p class="highlight-text">
+            I believe consistency + skill + faith = success.
           </p>
         </div>
-
       </div>
     </div>
   </section>
 
   <div class="footer-nav-box">
     <a href="index.html">Home</a>
-    <a href="about.html">Me</a>
+    <a href="about.html" class="active">Me</a>
     <a href="projects.html">Projects</a>
     <a href="certificates.html">Certificates</a>
     <a href="experience.html">Experience</a>
-    <a href="contact.html" class="active">Contact</a>
+    <a href="contact.html">Contact</a>
   </div>
 
   <button id="scrollTopBtn">↑</button>
 
   <script src="script.js"></script>
-
 </body>
 </html>

@@ -256,13 +256,19 @@ body.dark .theme-toggle {
 /* GRID */
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
@@ -625,4 +631,15 @@ body.dark .footer-nav-box a:hover {
   left: 8px;
   transition: 0.3s;
   font-size: 14px;
+}
+
+.duo-icon {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+  transition: 0.3s ease;
+}
+
+.duo-icon:hover {
+  transform: scale(1.1);
 }
